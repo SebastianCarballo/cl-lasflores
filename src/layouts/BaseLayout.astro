@@ -88,8 +88,8 @@ const ogAlt = imageAlt ?? fullTitle;
     <slot name="head" />
 
     {/* Vercel Speed Insights — métricas de rendimiento reales (Core Web Vitals).
-         Se activa cuando PUBLIC_SPEED_INSIGHTS_ID está definido. */}
-    {import.meta.env.PUBLIC_SPEED_INSIGHTS_ID && <SpeedInsights />}
+         Se activa automáticamente en producción en Vercel. No rastrea en desarrollo. */}
+    <SpeedInsights />
 
     {/* Meta Pixel (código oficial de Meta, inline en el <head>):
          el detector de Events Manager lo ve sin esperar a JS diferido/Vite.
