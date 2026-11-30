@@ -4,6 +4,7 @@ import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import Asistente from '@/components/Asistente.astro';
 import SpeedInsights from '@vercel/speed-insights/astro';
+import Analytics from '@vercel/analytics/astro';
 import type { SeoProps } from '@/utils/site';
 import { SITE, ogImageMeta } from '@/utils/site';
 // Preload de los únicos subsets que usa el copy en español (verificado: 0
@@ -90,6 +91,10 @@ const ogAlt = imageAlt ?? fullTitle;
     {/* Vercel Speed Insights — métricas de rendimiento reales (Core Web Vitals).
          Se activa cuando PUBLIC_SPEED_INSIGHTS_ID está definido. */}
     {import.meta.env.PUBLIC_SPEED_INSIGHTS_ID && <SpeedInsights />}
+
+    {/* Vercel Web Analytics — seguimiento de visitantes y páginas vistas.
+         Se activa automáticamente en proyectos Vercel con Analytics habilitado. */}
+    <Analytics />
 
     {/* Meta Pixel (código oficial de Meta, inline en el <head>):
          el detector de Events Manager lo ve sin esperar a JS diferido/Vite.
