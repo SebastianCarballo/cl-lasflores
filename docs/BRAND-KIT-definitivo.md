@@ -307,7 +307,7 @@ Otras reglas no negociables:
 | `logo-flores.webp` | Logo principal (cabeza + PWA maskable) |
 | `favicon-flores.png` / `apple-touch-icon-flores.png` | Favicon |
 | `icono-192.png` / `icono-512.png` | PWA |
-| `og-cover.png` (1200×630) | Vista previa en WhatsApp / Facebook / X |
+| `og-hero.jpg` (1200×630) | Vista previa del hero en WhatsApp / Facebook / X |
 | `clasificados-las-flores.webp` | Arte de marca |
 | `memby-studio.webp` | Logo del socio estratégico |
 

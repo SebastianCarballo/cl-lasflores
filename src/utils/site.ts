@@ -44,11 +44,11 @@ export const SITE = {
   tagline: 'El directorio local de Las Flores, Buenos Aires',
   url: 'https://clasificadoslasflores.com.ar',
   locale: 'es_AR',
-  // Cover de portada para Open Graph. Las dimensiones son las reales del
-  // archivo (ver tests/e2e/og.spec.ts). Si se reemplaza public/og-cover.png,
-  // hay que actualizarlas acá o las redes recortarán mal la vista previa.
+  // Captura raster del hero para vistas previas Open Graph y Twitter.
+  // Mantener dimensiones sincronizadas con el JPG y tests/e2e/og.spec.ts.
   ogCover: {
-    src: '/og-cover.png',
+    src: '/og-hero.jpg',
+    ext: 'jpeg' as const,
     width: 1200,
     height: 630,
   },
@@ -84,12 +84,12 @@ export interface OgImageMeta {
  * previa de las fichas con foto 4:3 o vertical.
  */
 export function ogImageMeta(image?: string | ImageMetadata): OgImageMeta {
-  if (image === undefined) return { ...SITE.ogCover, ext: 'png' };
+  if (image === undefined) return { ...SITE.ogCover };
 
   const src = typeof image === 'string' ? image : image.src;
 
   // Sin SVG: los crawlers de redes no lo renderizan.
-  if (!OG_RASTER.test(src)) return { ...SITE.ogCover, ext: 'png' };
+  if (!OG_RASTER.test(src)) return { ...SITE.ogCover };
 
   const ext = /\.jpe?g$/i.test(src) ? 'jpeg' : /\.webp$/i.test(src) ? 'webp' : 'png';
   // Un asset local trae sus dimensiones reales; de una ruta pública no se
