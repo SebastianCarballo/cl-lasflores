@@ -42,9 +42,7 @@ export interface SeoProps {
 export const SITE = {
   name: 'Clasificados Las Flores',
   tagline: 'El directorio local de Las Flores, Buenos Aires',
-  url: 'https://clasificadoslasflores.com.ar',
-  // Keep OG assets on the Vercel host that is actually shared and fetched.
-  ogImageBaseUrl: 'https://clasificadoslasflores.vercel.app',
+  url: 'https://clasificadoslasflores.vercel.app',
   locale: 'es_AR',
   // Captura raster del hero para vistas previas Open Graph y Twitter.
   // Mantener dimensiones sincronizadas con el JPG y tests/e2e/og.spec.ts.

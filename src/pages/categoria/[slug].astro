@@ -4,6 +4,7 @@ import BusinessCard from '@/components/BusinessCard.astro';
 import SlotPublicitario from '@/components/SlotPublicitario.astro';
 import { listCategories, getCategory } from '@/data/categories';
 import { listBusinesses } from '@/data/businesses';
+import { SITE } from '@/utils/site';
 
 export const prerender = true;
 
@@ -26,7 +27,7 @@ const schema = {
   itemListElement: results.map((b, i) => ({
     '@type': 'ListItem',
     position: i + 1,
-    url: `https://clasificadoslasflores.com.ar/comercio/${b.slug}`,
+    url: `${SITE.url}/comercio/${b.slug}`,
     name: b.name,
   })),
 };

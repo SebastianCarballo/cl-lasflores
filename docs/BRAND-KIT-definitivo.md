@@ -3,7 +3,7 @@
 > Versión 2 · Unifica dos fuentes que se habían separado: **el sistema que ya corre en la web** (`BRAND-KIT.md` + `DESIGN.md` + `src/styles/global.css`) y **la paleta que trabajamos para el UI kit** (azul `#0791FE`, tinta `#0B192C`, naranja `#FF6B00`).
 > Reemplaza a `BRAND-KIT.md` y a la primera versión `kit-de-marca-clasificados-las-flores.md`.
 > Marca: **Clasificados Las Flores** — "El directorio local de Las Flores, Buenos Aires". Tagline: *Lo que necesitás, más cerca.*
-> Sitio: `https://clasificadoslasflores.com.ar`
+> Sitio: `https://clasificadoslasflores.vercel.app`
 
 ---
 

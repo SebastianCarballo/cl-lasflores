@@ -21,6 +21,33 @@ async function imageSize(url: string): Promise<{ width: number; height: number }
 }
 
 test.describe('Open Graph', () => {
+  test('canonicals, schema y robots usan el dominio Vercel', async ({ page, request }) => {
+    const host = 'https://clasificadoslasflores.vercel.app';
+
+    for (const route of ['/', '/planes/', '/directorio/', '/categoria/servicios/']) {
+      await page.goto(route);
+      const canonical = await page.getAttribute('link[rel="canonical"]', 'href');
+      const ogUrl = await metas(page, 'meta[property="og:url"]');
+      expect(canonical?.startsWith(`${host}/`)).toBe(true);
+      expect(ogUrl).toEqual([canonical]);
+    }
+
+    await page.goto('/');
+    const schemas = (await page.locator('script[type="application/ld+json"]').allTextContents()).join('');
+    expect(schemas).toContain(host);
+    expect(schemas).not.toContain('.com.ar');
+
+    const sitemapResponse = await request.get('/sitemap.xml');
+    expect(sitemapResponse.ok()).toBe(true);
+    const sitemap = await sitemapResponse.text();
+    expect(sitemap).toContain(`<loc>${host}/</loc>`);
+    expect(sitemap).not.toContain('.com.ar');
+
+    const robotsResponse = await request.get('/robots.txt');
+    expect(robotsResponse.ok()).toBe(true);
+    expect(await robotsResponse.text()).toContain(`Sitemap: ${host}/sitemap.xml`);
+  });
+
   test('la home anuncia la imagen del hero con dimensiones reales', async ({ page, baseURL }) => {
     await page.goto('/');
 
@@ -91,6 +118,6 @@ test.describe('Open Graph', () => {
     const canonical = await page.getAttribute('link[rel="canonical"]', 'href');
     const ogUrl = await metas(page, 'meta[property="og:url"]');
     expect(ogUrl[0]).toBe(canonical);
-    expect(ogUrl[0]).toBe('https://clasificadoslasflores.com.ar/planes/');
+    expect(ogUrl[0]).toBe('https://clasificadoslasflores.vercel.app/planes/');
   });
 });

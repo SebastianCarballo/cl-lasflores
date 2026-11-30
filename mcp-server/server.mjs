@@ -11,6 +11,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content');
+const SITE_URL = 'https://clasificadoslasflores.vercel.app';
 
 async function loadCollection(dir) {
   const files = (await readdir(join(ROOT, dir))).filter((f) => f.endsWith('.json'));
@@ -85,7 +86,7 @@ server.registerTool(
           plan: b.plan,
           verificado: b.verified,
           whatsapp: b.hasWhatsAppButton ? b.whatsapp ?? null : null,
-          ficha: `https://clasificadoslasflores.com.ar/comercio/${b.slug}`,
+          ficha: `${SITE_URL}/comercio/${b.slug}`,
         }))
         .slice(0, limite),
     );

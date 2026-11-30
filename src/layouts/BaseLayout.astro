@@ -31,7 +31,7 @@ const canonicalUrl = canonical ?? `${SITE.url}${Astro.url.pathname}`;
 const og = ogImageMeta(image);
 const imageUrl = og.src.startsWith('http')
   ? og.src
-  : new URL(og.src, SITE.ogImageBaseUrl).toString();
+  : new URL(og.src, SITE.url).toString();
 const ogAlt = imageAlt ?? fullTitle;
 ---
 

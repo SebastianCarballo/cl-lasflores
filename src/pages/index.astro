@@ -14,8 +14,7 @@ import Icon from '@/components/Icon.astro';
 import { listBusinesses } from '@/data/businesses';
 import { listCategories } from '@/data/categories';
 import { listPlans } from '@/data/plans';
-import { planesVisibles } from '@/utils/site';
-import { organizationSchema, faqPageSchema } from '@/utils/site';
+import { SITE, faqPageSchema, organizationSchema, planesVisibles } from '@/utils/site';
 
 const businesses = await listBusinesses();
 const categories = await listCategories();
@@ -47,10 +46,10 @@ const schema = [
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Clasificados Las Flores',
-    url: 'https://clasificadoslasflores.com.ar',
+    url: SITE.url,
     potentialAction: {
       '@type': 'SearchAction',
-      target: 'https://clasificadoslasflores.com.ar/directorio?q={search_term_string}',
+      target: `${SITE.url}/directorio?q={search_term_string}`,
       'query-input': 'required name=search_term_string',
     },
   },

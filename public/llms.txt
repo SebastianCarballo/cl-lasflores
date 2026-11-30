@@ -4,7 +4,7 @@ Directorio y guía comercial de la ciudad de Las Flores, provincia de Buenos
 Aires, Argentina. No del barrio de Flores de la Ciudad de Buenos Aires.
 
 Comercios, oficios y servicios locales con contacto directo por WhatsApp.
-Publicar empieza gratis. Sitio: https://clasificadoslasflores.com.ar
+Publicar empieza gratis. Sitio: https://clasificadoslasflores.vercel.app
 
 ## Datos de contacto (NAP)
 
@@ -15,17 +15,17 @@ Publicar empieza gratis. Sitio: https://clasificadoslasflores.com.ar
 
 ## Secciones
 
-- Inicio: https://clasificadoslasflores.com.ar/
-- Directorio (buscar por rubro o palabra): https://clasificadoslasflores.com.ar/directorio
-- Categorías: gastronomía, servicios, comercios, inmuebles, vehículos, empleo, salud, educación — https://clasificadoslasflores.com.ar/categoria/servicios
-- Planes y precios: https://clasificadoslasflores.com.ar/planes
-- Publicar un negocio: https://clasificadoslasflores.com.ar/publicar
-- Guía de WhatsApp para comercios: https://clasificadoslasflores.com.ar/guia-whatsapp
-- Contacto: https://clasificadoslasflores.com.ar/contacto
-- Nosotros (quiénes somos y cómo verificamos): https://clasificadoslasflores.com.ar/nosotros
-- Privacidad: https://clasificadoslasflores.com.ar/privacidad
-- Términos: https://clasificadoslasflores.com.ar/terminos
-- Datos estructurados: sitemap https://clasificadoslasflores.com.ar/sitemap.xml
+- Inicio: https://clasificadoslasflores.vercel.app/
+- Directorio (buscar por rubro o palabra): https://clasificadoslasflores.vercel.app/directorio
+- Categorías: gastronomía, servicios, comercios, inmuebles, vehículos, empleo, salud, educación — https://clasificadoslasflores.vercel.app/categoria/servicios
+- Planes y precios: https://clasificadoslasflores.vercel.app/planes
+- Publicar un negocio: https://clasificadoslasflores.vercel.app/publicar
+- Guía de WhatsApp para comercios: https://clasificadoslasflores.vercel.app/guia-whatsapp
+- Contacto: https://clasificadoslasflores.vercel.app/contacto
+- Nosotros (quiénes somos y cómo verificamos): https://clasificadoslasflores.vercel.app/nosotros
+- Privacidad: https://clasificadoslasflores.vercel.app/privacidad
+- Términos: https://clasificadoslasflores.vercel.app/terminos
+- Datos estructurados: sitemap https://clasificadoslasflores.vercel.app/sitemap.xml
 
 ## Planes
 

@@ -4,7 +4,7 @@ Documento de marca y sistema visual del portal. Fuente de verdad técnica: `DESI
 
 > Marca: **Clasificados Las Flores** — "El directorio local de Las Flores, Buenos Aires".  
 > Tagline interno: *Lo que necesitás, más cerca.*  
-> Sitio: `https://clasificadoslasflores.com.ar` · WhatsApp comercial: `+54 9 2244 42-8714`
+> Sitio: `https://clasificadoslasflores.vercel.app` · WhatsApp comercial: `+54 9 2244 42-8714`
 
 ---
 
