@@ -29,7 +29,9 @@ const canonicalUrl = canonical ?? `${SITE.url}${Astro.url.pathname}`;
 // Open Graph: resuelve la imagen a un formato que las redes sepan renderizar
 // (nunca SVG) y con sus dimensiones reales, no 1200x630 inventadas.
 const og = ogImageMeta(image);
-const imageUrl = og.src.startsWith('http') ? og.src : `${SITE.url}${og.src}`;
+const imageUrl = og.src.startsWith('http')
+  ? og.src
+  : new URL(og.src, SITE.ogImageBaseUrl).toString();
 const ogAlt = imageAlt ?? fullTitle;
 ---
 

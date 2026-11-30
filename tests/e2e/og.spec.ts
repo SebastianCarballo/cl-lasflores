@@ -31,7 +31,7 @@ test.describe('Open Graph', () => {
     const width = await metas(page, 'meta[property="og:image:width"]');
     const height = await metas(page, 'meta[property="og:image:height"]');
 
-    expect(ogImage).toEqual(['https://clasificadoslasflores.com.ar/og-hero.jpg']);
+    expect(ogImage).toEqual(['https://clasificadoslasflores.vercel.app/og-hero.jpg']);
     expect(twitterImage).toEqual(ogImage);
     expect(twitterCard).toEqual(['summary_large_image']);
     expect(ogType).toEqual(['image/jpeg']);
@@ -51,7 +51,7 @@ test.describe('Open Graph', () => {
     const ogImage = await metas(page, 'meta[property="og:image"]');
     expect(ogImage).toHaveLength(1);
     // El placeholder de la ficha es .svg: cae al cover en vez de romperse.
-    expect(ogImage[0]).toBe('https://clasificadoslasflores.com.ar/og-hero.jpg');
+    expect(ogImage[0]).toBe('https://clasificadoslasflores.vercel.app/og-hero.jpg');
     expect(ogImage[0]).not.toMatch(/\.svg$/i);
 
     // La ficha es contenido fechado y así se declara.
