@@ -54,12 +54,14 @@ test.describe('Open Graph', () => {
     const ogImage = await metas(page, 'meta[property="og:image"]');
     const twitterImage = await metas(page, 'meta[name="twitter:image"]');
     const twitterCard = await metas(page, 'meta[name="twitter:card"]');
+    const secureImage = await metas(page, 'meta[property="og:image:secure_url"]');
     const ogType = await metas(page, 'meta[property="og:image:type"]');
     const width = await metas(page, 'meta[property="og:image:width"]');
     const height = await metas(page, 'meta[property="og:image:height"]');
 
     expect(ogImage).toEqual(['https://clasificadoslasflores.vercel.app/og-hero.jpg']);
     expect(twitterImage).toEqual(ogImage);
+    expect(secureImage).toEqual(ogImage);
     expect(twitterCard).toEqual(['summary_large_image']);
     expect(ogType).toEqual(['image/jpeg']);
     expect(width).toEqual(['1200']);
