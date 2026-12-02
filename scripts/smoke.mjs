@@ -68,7 +68,11 @@ try {
   check('home 200', home.status === 200, String(home.status));
   check('home tiene 1 h1', (home.text.match(/<h1/g) ?? []).length === 1);
   check('home canonical', home.text.includes('rel="canonical"'));
-  check('home OG propia', home.text.includes('/og-cover.png'));
+  check(
+    'home OG propia',
+    home.text.includes('/og-hero.jpg') &&
+      home.text.includes('og:image:secure_url'),
+  );
   // La banda de confianza muestra datos reales: el tercer stat alterna entre
   // "perfiles verificados" y "empezar es gratis" según cuántos haya verificados,
   // así que el check acepta cualquiera de los dos en vez de exigir uno solo.
